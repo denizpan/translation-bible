@@ -1,0 +1,18 @@
+{
+  "name": "translation-bible",
+  "description": "Translation Bible, Human-Style Writing and Human-Style Rewrite: three standards for professional translation in five modes, natural new writing and editing a draft without changing its meaning.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Deniz Arsan"
+  },
+  "repository": "https://github.com/denizpan/translation-bible",
+  "license": "MIT",
+  "keywords": [
+    "translation",
+    "writing",
+    "editing",
+    "localization",
+    "ai-writing",
+    "claude-code"
+  ]
+}

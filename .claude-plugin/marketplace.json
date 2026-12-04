@@ -1,0 +1,18 @@
+{
+  "name": "translation-bible",
+  "owner": {
+    "name": "Deniz Arsan"
+  },
+  "metadata": {
+    "description": "Translation Bible, Human-Style Writing and Human-Style Rewrite: three standards for professional translation in five modes, natural new writing and editing a draft without changing its meaning.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "translation-bible",
+      "source": "./",
+      "description": "Translation Bible, Human-Style Writing and Human-Style Rewrite: three standards for professional translation in five modes, natural new writing and editing a draft without changing its meaning.",
+      "version": "0.1.0"
+    }
+  ]
+}
