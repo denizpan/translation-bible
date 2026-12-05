@@ -79,6 +79,7 @@ conflict with the standards, your project rules win.
 - [denetci-ajani](https://github.com/denizpan/denetci-ajani): an independent auditor agent that checks work before it is called done (in Turkish)
 - [kling-ai-skill](https://github.com/denizpan/kling-ai-skill): Kling AI video guide
 - [elevenlabs-skill](https://github.com/denizpan/elevenlabs-skill): ElevenLabs guide
+- [chatgpt-claude-bridge](https://github.com/denizpan/chatgpt-claude-bridge): a local mailbox that lets Claude Code and Codex leave each other messages
 
 ## Licence
 
